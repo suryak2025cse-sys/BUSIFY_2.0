@@ -1,0 +1,4 @@
+body { background: #f8f9fa; }
+.card { border-radius: 16px; }
+.list-group-item { border-radius: 10px; margin-bottom: 6px; }
+#map { border-radius: 12px; }
